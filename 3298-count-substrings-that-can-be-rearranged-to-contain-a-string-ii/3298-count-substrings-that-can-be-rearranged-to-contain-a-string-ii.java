@@ -2,9 +2,10 @@ class Solution {
     public long validSubstringCount(String word1, String word2) {
         if(word2.length()>word1.length()) return 0;
 
-        Map<Character,Integer> map=new HashMap<>();
+        int[] freq=new int[26];
+
         for(char ch:word2.toCharArray()){
-            map.put(ch,map.getOrDefault(ch,0)+1);
+            freq[ch-'a']++;
         }
 
         long result=0;
@@ -12,26 +13,27 @@ class Solution {
         int missing=word2.length();
 
         for(int right=0;right<word1.length();right++){
-            char c=word1.charAt(right);
+            int index=word1.charAt(right)-'a';
 
-            if(map.getOrDefault(c,0)>0) missing--;
+            if(freq[index]>0){
+                missing--;
+            }
 
-            map.put(c,map.getOrDefault(c,0)-1);
+            freq[index]--;
 
             while(missing==0){
                 result+=word1.length()-right;
 
-                char remove=word1.charAt(left);
-                map.put(remove,map.get(remove)+1);
+                int leftI=word1.charAt(left)-'a';
+                freq[leftI]++;
 
-                if(map.get(remove)>0){
-                    missing++;
-                }
+                if(freq[leftI]>0) missing++;
 
                 left++;
             }
         }
-         return result;
+
+        return result;
         
     }
 }
