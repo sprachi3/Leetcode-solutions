@@ -86,6 +86,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0763-partition-labels](https://github.com/sprachi3/Leetcode-solutions/tree/master/0763-partition-labels) |
 | [1614-maximum-nesting-depth-of-the-parentheses](https://github.com/sprachi3/Leetcode-solutions/tree/master/1614-maximum-nesting-depth-of-the-parentheses) |
 | [2409-count-days-spent-together](https://github.com/sprachi3/Leetcode-solutions/tree/master/2409-count-days-spent-together) |
+| [3298-count-substrings-that-can-be-rearranged-to-contain-a-string-ii](https://github.com/sprachi3/Leetcode-solutions/tree/master/3298-count-substrings-that-can-be-rearranged-to-contain-a-string-ii) |
 | [3863-minimum-operations-to-sort-a-string](https://github.com/sprachi3/Leetcode-solutions/tree/master/3863-minimum-operations-to-sort-a-string) |
 ## Hash Table
 |  |
@@ -103,6 +104,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0560-subarray-sum-equals-k](https://github.com/sprachi3/Leetcode-solutions/tree/master/0560-subarray-sum-equals-k) |
 | [0567-permutation-in-string](https://github.com/sprachi3/Leetcode-solutions/tree/master/0567-permutation-in-string) |
 | [0763-partition-labels](https://github.com/sprachi3/Leetcode-solutions/tree/master/0763-partition-labels) |
+| [3298-count-substrings-that-can-be-rearranged-to-contain-a-string-ii](https://github.com/sprachi3/Leetcode-solutions/tree/master/3298-count-substrings-that-can-be-rearranged-to-contain-a-string-ii) |
 ## Linked List
 |  |
 | ------- |
@@ -194,6 +196,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0209-minimum-size-subarray-sum](https://github.com/sprachi3/Leetcode-solutions/tree/master/0209-minimum-size-subarray-sum) |
 | [0438-find-all-anagrams-in-a-string](https://github.com/sprachi3/Leetcode-solutions/tree/master/0438-find-all-anagrams-in-a-string) |
 | [0567-permutation-in-string](https://github.com/sprachi3/Leetcode-solutions/tree/master/0567-permutation-in-string) |
+| [3298-count-substrings-that-can-be-rearranged-to-contain-a-string-ii](https://github.com/sprachi3/Leetcode-solutions/tree/master/3298-count-substrings-that-can-be-rearranged-to-contain-a-string-ii) |
 ## Binary Search
 |  |
 | ------- |
