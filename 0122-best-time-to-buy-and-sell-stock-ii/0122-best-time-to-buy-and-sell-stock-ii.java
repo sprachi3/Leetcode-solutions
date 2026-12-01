@@ -6,7 +6,6 @@ class Solution {
                 profit+=prices[i+1]-prices[i];
             }
         }
-
         return profit;
     }
 }
